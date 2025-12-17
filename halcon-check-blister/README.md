@@ -87,6 +87,7 @@ images/blister_01.png
 
 ## 📁 项目结构
 
+```
 pill-inspection/
 ├── check_blister.hdev
 ├── images/
@@ -95,7 +96,7 @@ pill-inspection/
 │ ├── blister_02.png
 │ └── ...
 └── README.md
-
+```
 
 ---
 
