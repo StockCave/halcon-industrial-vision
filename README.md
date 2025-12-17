@@ -27,7 +27,7 @@
 
 ## 📂 项目列表
 
-### 1️⃣ 药片检测（Pill Inspection）
+### 1️⃣ 药片检测（Check-blister）
 📁 `check-blister/`
 
 **应用场景：**  
@@ -43,7 +43,7 @@
 - 自适应阈值（`var_threshold`）
 - 区域形态学与规则判定
 
-👉 [查看项目详情](./check-blister)
+👉 [查看项目详情](./halcon-check-blister)
 
 ---
 
